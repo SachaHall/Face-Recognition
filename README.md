@@ -5,7 +5,7 @@ This repository contains our models, datasets and the UI application.
 
 ##### Models
 Our simple CNN model is in the first_cnn.ipynb file.
-The more advanced CNN model, where we used a bigger dataset, is accessible at advanced_cnn.ipynb.
+The more advanced CNN model, where we used a bigger dataset, is accessible at improved_cnn.ipynb.
 The cosine model, where we used metric learning and cosine similarity to train our model, is at cosine_model.ipynb.
 
 ##### Application
