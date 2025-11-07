@@ -1,0 +1,12 @@
+{
+  "image_size": [
+    128,
+    128
+  ],
+  "batch_size": 64,
+  "epochs": 20,
+  "embedding_dim": 128,
+  "num_classes": 9131,
+  "final_val_accuracy": 0.7995458841323853,
+  "final_val_loss": 0.7483595013618469
+}
